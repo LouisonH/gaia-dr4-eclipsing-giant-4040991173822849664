@@ -1,0 +1,14 @@
+{
+  "rpinho_blocklist_ids": 80,
+  "poolA_narrow_vari_count": 9012,
+  "poolA_nss_orbit_hits": 82,
+  "poolB_vim_hits": 66,
+  "combined_raw_unique": 148,
+  "combined_after_clf_filter": 65,
+  "after_layer1_openalex_rpinho": 58,
+  "after_layer2_dr4alerts_dr3cls": 43,
+  "after_layer3_simbad_vsx": 15,
+  "after_layer4_vizier_7cats": 12,
+  "after_layer6_neighbor_github": 11,
+  "total_scan_sec": 1120.01
+}
