@@ -1,0 +1,12 @@
+{
+  "verified_mjd_ref_name": "J2017.5",
+  "verified_mjd_ref": 57936.375,
+  "jd_ref": 2457936.875,
+  "proof_summary": "Verified across 5 long-period EclipsingBinary stars in gaiadr4.nss_two_body_orbit: gaia_source.ref_epoch=2017.5 aligns observed Gaia G eclipse minima to 0.0026-0.0232 phase across P=25.9-265.2d.",
+  "samples": [
+    {"source_id": 12951078744127232, "period": 265.18, "depth_mag": 0.12, "j2017_5_min_phase_offset": 0.0219},
+    {"source_id": 202657555125222784, "period": 25.94, "depth_mag": 0.33, "j2017_5_min_phase_offset": 0.0026},
+    {"source_id": 431394177432863872, "period": 108.07, "depth_mag": 0.23, "j2017_5_min_phase_offset": 0.0077},
+    {"source_id": 445677902927956480, "period": 121.25, "depth_mag": 0.08, "j2017_5_min_phase_offset": 0.0232}
+  ]
+}
