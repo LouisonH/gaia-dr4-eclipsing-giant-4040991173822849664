@@ -1,0 +1,22 @@
+{
+  "verified_count": 11,
+  "gaia_gate_passed_with_asassn": 1,
+  "confirmed_nss_new": 1,
+  "gaia_nss_cand": 0,
+  "rejected_in_step2": 10,
+  "ephemeris_4040991173822849664": {
+    "P_ecl_d": 457.675,
+    "P_ecl_unc_est_d": 1.41,
+    "T0_pri_mjd": 57854.086,
+    "P_astro_vs_P_ecl_sigma": 0.4,
+    "phi_sec": 0.4345,
+    "e_cos_w_phot": -0.103,
+    "e_cos_w_astro": -0.1386,
+    "next_primary_mjd": 61515.48,
+    "next_primary_utc": "2027-04-20",
+    "next_primary_epoch_num": 8,
+    "next_secondary_mjd": 61714.32,
+    "next_secondary_utc": "2027-11-05",
+    "following_primary_2028_utc": "2028-07-21"
+  }
+}
