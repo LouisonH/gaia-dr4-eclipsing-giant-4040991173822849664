@@ -1,0 +1,91 @@
+{
+  "source_id": 4040991173822849664,
+  "aliases": {
+    "2MASS": "17424351-3556445",
+    "AllWISE": "J174243.51-355644.4",
+    "Gaia_DR3": 4040991173822849664
+  },
+  "astrometry_gaia_dr4": {
+    "ra_deg": 265.681325516751,
+    "dec_deg": -35.94570543818587,
+    "l_deg": 353.70309856257853,
+    "b_deg": -3.1455378479007656,
+    "parallax_mas": 0.6064539520821485,
+    "parallax_err_mas": 0.012067507,
+    "dist_pc": 1648.9,
+    "p_astro_d": 454.3604,
+    "p_astro_err_d": 8.0764,
+    "eccentricity": 0.149,
+    "ecc_err": 0.2794,
+    "inclination_deg": 88.35,
+    "incl_err_deg": 6.15,
+    "a0_mas": 0.103,
+    "significance": 7.59,
+    "m1_msun": 1.153,
+    "m2_bounds_msun": [
+      0.143,
+      2.02
+    ],
+    "teff_k": 4623.2,
+    "logg": 2.1,
+    "radius_flame_rsun": 18.74
+  },
+  "eclipses_observed": {
+    "asassn_n_clean": 305,
+    "asassn_mjd_span": [
+      57456.34,
+      58384.07
+    ],
+    "asassn_v_med": 13.173,
+    "asassn_out_rms": 0.019,
+    "primary_1_asassn": {
+      "mjd": 57854.3542,
+      "utc": "2017-04-11",
+      "v_mag": 13.632,
+      "depth_mag": 0.459
+    },
+    "primary_2_asassn": {
+      "mjd": 58311.225,
+      "utc": "2018-07-12",
+      "v_mag": 13.564,
+      "depth_mag": 0.391
+    },
+    "primary_3_gaia": {
+      "mjd": 58769.7036,
+      "utc": "2019-10-13",
+      "g_dip": 0.465,
+      "bp_dip": 0.488,
+      "rp_dip": 0.457
+    },
+    "secondary_1_asassn": {
+      "mjd": 57595.2527,
+      "utc": "2016-07-26",
+      "v_mag": 13.356,
+      "depth_mag": 0.183
+    }
+  },
+  "ephemeris": {
+    "P_ecl_d": 457.675,
+    "P_ecl_unc_est_d": 1.41,
+    "T0_pri_mjd": 57854.086,
+    "P_astro_vs_P_ecl_sigma": 0.4,
+    "phi_sec": 0.4345,
+    "e_cos_w_phot": -0.103,
+    "e_cos_w_astro": -0.1386,
+    "next_primary_mjd": 61515.48,
+    "next_primary_utc": "2027-04-20",
+    "next_primary_epoch_num": 8,
+    "next_secondary_mjd": 61714.32,
+    "next_secondary_utc": "2027-11-05",
+    "following_primary_2028_utc": "2028-07-21"
+  },
+  "neowise": {
+    "n_clean": 194,
+    "w1_med": 8.176,
+    "w2_med": 8.228,
+    "w1_minus_w2": -0.052,
+    "w1_std": 0.024
+  },
+  "cutout_path": "cutouts/4040991173822849664_decaps2_optical.png",
+  "plot_path": "plots/4040991173822849664_discovery_card.png"
+}
