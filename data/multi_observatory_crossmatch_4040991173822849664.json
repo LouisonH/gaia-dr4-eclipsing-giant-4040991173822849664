@@ -1,0 +1,180 @@
+{
+  "source_id": "4040991173822849664",
+  "photos": [
+    "dss2",
+    "vvv",
+    "2mass",
+    "unwise",
+    "skymapper"
+  ],
+  "catalogs": {
+    "ESO_VISTA_VVV_DR2": {
+      "catalog": "II/348/vvv2",
+      "status": "HIT",
+      "row": {
+        "RAJ2000": "265.681364",
+        "DEJ2000": "-35.945686",
+        "iauname": "VVV J174243.52-355644.46",
+        "mClass": "-1",
+        "Zmag3": "10.481",
+        "e_Zmag3": "0.001",
+        "Zperrbits": "65552",
+        "Ymag3": "10.020",
+        "e_Ymag3": "0.001",
+        "Yperrbits": "65552",
+        "Jmag3": "11.321",
+        "e_Jmag3": "0.001",
+        "Jperrbits": "16",
+        "Hmag3": "9.050",
+        "e_Hmag3": "0.001",
+        "Hperrbits": "65552",
+        "Ksmag3": "8.662",
+        "e_Ksmag3": "0.001",
+        "Ksperrbits": "65552"
+      }
+    },
+    "ESO_VISTA_VVV_DR4": {
+      "catalog": "II/376/vvv4",
+      "status": "0_HITS"
+    },
+    "ESO_VST_VPHAS_DR2": {
+      "catalog": "II/341/vphasp",
+      "status": "0_HITS"
+    },
+    "ESO_DENIS_NIR": {
+      "catalog": "B/denis/denis",
+      "status": "0_HITS"
+    },
+    "NASA_Spitzer_GLIMPSE": {
+      "catalog": "II/293/glimpse",
+      "status": "0_HITS"
+    },
+    "NASA_CatWISE2020": {
+      "catalog": "II/365/catwise",
+      "status": "0_HITS"
+    },
+    "JAXA_AKARI_IRC": {
+      "catalog": "II/297/irc",
+      "status": "0_HITS"
+    },
+    "AAVSO_APASS_DR9": {
+      "catalog": "II/336/apass9",
+      "status": "HIT",
+      "row": {
+        "RAJ2000": "265.681399",
+        "DEJ2000": "-35.945584",
+        "e_RAJ2000": "0.286",
+        "e_DEJ2000": "0.318",
+        "Field": "20131735",
+        "nobs": "3",
+        "mobs": "15",
+        "B-V": "1.814",
+        "e_B-V": "0.029",
+        "Vmag": "13.150",
+        "e_Vmag": "0.010",
+        "Bmag": "14.965",
+        "e_Bmag": "0.027",
+        "g'mag": "14.076",
+        "e_g'mag": "0.018",
+        "r'mag": "12.447",
+        "e_r'mag": "0.048",
+        "i'mag": "11.510",
+        "e_i'mag": "0.079"
+      }
+    },
+    "NASA_GALEX_AIS": {
+      "catalog": "II/335/galex_ais",
+      "status": "0_HITS"
+    },
+    "ASKAP_RACS_Radio": {
+      "catalog": "J/PASA/38/e058/racs",
+      "status": "0_HITS"
+    },
+    "NRAO_NVSS_Radio": {
+      "catalog": "VIII/65/nvss",
+      "status": "0_HITS"
+    },
+    "USNO_UCAC4": {
+      "catalog": "I/322A/out",
+      "status": "HIT",
+      "row": {
+        "UCAC4": "271-111122",
+        "RAJ2000": "265.6813074",
+        "DEJ2000": "-35.9457012",
+        "ePos": "22",
+        "f.mag": "12.570",
+        "of": "0",
+        "db": "0",
+        "pmRA": "15.4",
+        "pmDE": "-2.4",
+        "Jmag": "9.398",
+        "Kmag": "8.352",
+        "Bmag": "14.969",
+        "Vmag": "13.152",
+        "rmag": "12.392",
+        "imag": "11.454",
+        "H": "0",
+        "A": "0",
+        "b": "0",
+        "h": "0",
+        "Z": "0",
+        "B": "0",
+        "L": "0",
+        "N": "0",
+        "S": "1"
+      }
+    },
+    "VizieR_TESS_TIC82": {
+      "catalog": "IV/39/tic82",
+      "status": "HIT",
+      "row": {
+        "TIC": "193778040",
+        "RAJ2000": "265.68131018456",
+        "DEJ2000": "-35.94569919337",
+        "UCAC4": "271-111122",
+        "2MASS": "17424351-3556445",
+        "GAIA": "4040991173822849664",
+        "S/G": "STAR",
+        "Ref": "tmgaia2",
+        "pmRA": "2.553",
+        "e_pmRA": "0.090",
+        "pmDE": "-1.293",
+        "e_pmDE": "0.065",
+        "r_pm": "gaia2",
+        "Teff": "4262.0",
+        "s_Teff": "122.0",
+        "Rad": "18.448",
+        "LClass": "GIANT",
+        "Dist": "1401.6000",
+        "s_Dist": "88.6900",
+        "e_Dist": "83.2000",
+        "E_Dist": "94.1800",
+        "r_Dist": "bj2018",
+        "r_Teff": "dered",
+        "e_RAJ2000": "1.459969",
+        "e_DEJ2000": "1.000988",
+        "RAOdeg": "265.68132376250",
+        "DEOdeg": "-35.94570476033",
+        "e_RAOdeg": "0.046145",
+        "e_DEOdeg": "0.037769",
+        "Sloan": "Sloan"
+      }
+    },
+    "Gaia_DR3_BailerJones": {
+      "catalog": "I/352/gedr3dis",
+      "status": "HIT",
+      "row": {
+        "Source": "4040991173822849664",
+        "RA_ICRS": "265.68132415337",
+        "DE_ICRS": "-35.94570500445",
+        "rgeo": "1339.08752000",
+        "b_rgeo": "1315.29712000",
+        "B_rgeo": "1371.19324000",
+        "rpgeo": "1341.42053000",
+        "b_rpgeo": "1310.31116000",
+        "B_rpgeo": "1373.33667000",
+        "Flag": "10033"
+      }
+    }
+  }
+}

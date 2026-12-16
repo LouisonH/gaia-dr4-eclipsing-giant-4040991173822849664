@@ -1,0 +1,160 @@
+{
+  "source_id": "4040991173822849664",
+  "tic_id": "TIC 193778040",
+  "ephemeris": {
+    "T0_pri_mjd": 57854.3542,
+    "P_ecl_d": 457.675,
+    "phi_sec": 0.4345
+  },
+  "tess_sectors": {
+    "S39": {
+      "n_all_finite": 3879,
+      "mjd_all_range": [
+        59361.28,
+        59389.218
+      ],
+      "n_q0": 2991,
+      "mjd_q0_range": [
+        59363.641,
+        59385.482
+      ],
+      "phase_q0_at_457.675d": [
+        0.2977,
+        0.3454
+      ],
+      "mad_raw_mag": 0.0434,
+      "mad_det_mag": 0.0052,
+      "det_min_max_mag": [
+        -0.0202,
+        0.0275
+      ],
+      "det_p99_mag": 0.0178,
+      "ls_peak_period_d": 7.083,
+      "ls_peak_norm_power": 0.3367,
+      "nonzero_quality_count": 888,
+      "nonzero_quality_codes_sample": [
+        32,
+        128,
+        164,
+        2048,
+        2176
+      ]
+    },
+    "S66": {
+      "n_all_finite": 12154,
+      "mjd_all_range": [
+        60097.175,
+        60125.93
+      ],
+      "n_q0": 8705,
+      "mjd_q0_range": [
+        60097.18,
+        60120.944
+      ],
+      "phase_q0_at_457.675d": [
+        0.9005,
+        0.9524
+      ],
+      "mad_raw_mag": 0.0166,
+      "mad_det_mag": 0.005,
+      "det_min_max_mag": [
+        -0.0255,
+        0.0351
+      ],
+      "det_p99_mag": 0.0192,
+      "ls_peak_period_d": 6.481,
+      "ls_peak_norm_power": 0.2222,
+      "nonzero_quality_count": 3449,
+      "nonzero_quality_codes_sample": [
+        32,
+        40,
+        128,
+        168,
+        2048,
+        2080,
+        2176,
+        2180,
+        2208,
+        2212
+      ],
+      "flagged_tail_60121_60126": {
+        "n": 2142,
+        "quality_codes": [
+          0,
+          2048,
+          2080,
+          2176,
+          2180,
+          2208,
+          2212
+        ],
+        "dmag_raw_median": -0.0234,
+        "dmag_raw_max": 1.4055
+      }
+    },
+    "S93": {
+      "n_all_finite": 10390,
+      "mjd_all_range": [
+        60829.359,
+        60854.859
+      ],
+      "n_q0": 9732,
+      "mjd_q0_range": [
+        60829.366,
+        60854.662
+      ],
+      "phase_q0_at_457.675d": [
+        0.5003,
+        0.5555
+      ],
+      "mad_raw_mag": 0.0452,
+      "mad_det_mag": 0.0067,
+      "det_min_max_mag": [
+        -0.0432,
+        0.0425
+      ],
+      "det_p99_mag": 0.0162,
+      "ls_peak_period_d": 12.0,
+      "ls_peak_norm_power": 0.2477,
+      "nonzero_quality_count": 658,
+      "nonzero_quality_codes_sample": [
+        32,
+        40,
+        128,
+        168,
+        2048,
+        2176
+      ]
+    }
+  },
+  "s66_clean_e5_period_exclusion_d": [
+    448.565,
+    453.318
+  ],
+  "vizier_sed": {
+    "2MASS": {
+      "RAJ2000": 265.681299,
+      "DEJ2000": -35.945721,
+      "Jmag": 9.398,
+      "e_Jmag": 0.02,
+      "Hmag": 8.632,
+      "e_Hmag": 0.02,
+      "Kmag": 8.352,
+      "e_Kmag": 0.023,
+      "Qflg": "AAA"
+    },
+    "AllWISE": {
+      "RAJ2000": 265.6813287,
+      "DEJ2000": -35.9456872,
+      "W1mag": 8.175,
+      "e_W1mag": 0.023,
+      "W2mag": 8.224,
+      "e_W2mag": 0.02,
+      "W3mag": 8.198,
+      "e_W3mag": 0.029,
+      "W4mag": 8.15,
+      "e_W4mag": 0.269,
+      "qph": "AAAB"
+    }
+  }
+}

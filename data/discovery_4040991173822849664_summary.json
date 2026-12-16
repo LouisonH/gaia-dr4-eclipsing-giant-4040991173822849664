@@ -1,8 +1,8 @@
 {
   "source_id": 4040991173822849664,
   "aliases": {
-    "2MASS": "17424351-3556445",
-    "AllWISE": "J174243.51-355644.4",
+    "2MASS": "nan",
+    "AllWISE": "nan",
     "Gaia_DR3": 4040991173822849664
   },
   "astrometry_gaia_dr4": {
@@ -62,11 +62,10 @@
       "utc": "2016-07-26",
       "v_mag": 13.356,
       "depth_mag": 0.183
-    }
+    },
+    "asassn_n_unique_nights": 174
   },
   "ephemeris": {
-    "P_ecl_d": 457.675,
-    "P_ecl_unc_est_d": 1.41,
     "T0_pri_mjd": 57854.086,
     "P_astro_vs_P_ecl_sigma": 0.4,
     "phi_sec": 0.4345,
@@ -77,7 +76,11 @@
     "next_primary_epoch_num": 8,
     "next_secondary_mjd": 61714.32,
     "next_secondary_utc": "2027-11-05",
-    "following_primary_2028_utc": "2028-07-21"
+    "following_primary_2028_utc": "2028-07-21",
+    "P_ecl_prelim_d": 457.675,
+    "ephemeris_note": "Preliminary linear fit to 3 sparse single-night primaries; true eclipse centers unconstrained within ~2-3 d.",
+    "next_primary_unc_d": 15.1,
+    "next_primary_window_utc": "2027-04 (MJD 61515 +/- 15 d)"
   },
   "neowise": {
     "n_clean": 194,
@@ -86,6 +89,12 @@
     "w1_minus_w2": -0.052,
     "w1_std": 0.024
   },
-  "cutout_path": "cutouts/4040991173822849664_decaps2_optical.png",
-  "plot_path": "plots/4040991173822849664_discovery_card.png"
+  "cutout_path": "/Users/hansenlouis/Desktop/HansenL/论文发表调研/HansenLouis_0o0_Louyee_HansenL/trackA_orbital_occultations/cutouts/4040991173822849664_decaps2_optical.png",
+  "plot_path": "/Users/hansenlouis/Desktop/HansenL/论文发表调研/HansenLouis_0o0_Louyee_HansenL/trackA_orbital_occultations/plots/4040991173822849664_discovery_card.png",
+  "rvs_summary": {
+    "n_rv_transits": 14,
+    "n_vbroad_transits": 12,
+    "delta_rv_kms": 34.37,
+    "rv_chisq_pvalue": 0.0
+  }
 }

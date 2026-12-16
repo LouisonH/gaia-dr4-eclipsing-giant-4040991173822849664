@@ -1,0 +1,83 @@
+{
+  "source_id": "4040991173822849664",
+  "bai2019_naoc_lamost_ml": {
+    "catalog": "J/AJ/158/93",
+    "Teff_K": 4585,
+    "e_Teff_K": 207,
+    "ref": "Bai et al. (2019, AJ, 158, 93, NAOC/CAS)"
+  },
+  "other_vizier_hits": {
+    "Bai+2020_NAOC_Reddening": {
+      "catalog": "J/AJ/159/84",
+      "row": {
+        "Source": "4040991173822849664",
+        "RA_ICRS": "265.68132376250",
+        "DE_ICRS": "-35.94570476033",
+        "E(BP-RP)": "9.54e-01",
+        "e_E(BP-RP)": "0.027890"
+      }
+    }
+  },
+  "wang_chen_2019_naoc_extinction": {
+    "ref": "Wang & Chen (2019, ApJ, 877, 116, NAOC/CAS)",
+    "DM_mag": 11.086,
+    "A_V_from_JKs": 2.4,
+    "E_BV_from_JKs": 0.76,
+    "A_G_from_JKs": 1.89,
+    "A_V_from_BPRP": 2.7,
+    "M_G_abs_mag": -0.74
+  },
+  "lamost_footprint_check": {
+    "target_dec_deg": -35.945705,
+    "lamost_min_dec_deg": -10.0,
+    "lamost_dr7_dr9_hits": 0,
+    "reason": "Target Dec = -35.95 deg lies 26 deg south of LAMOST Xinglong declination limit (-10 deg)."
+  },
+  "chinese_observatories_2027_04_20": [
+    {
+      "site": "丽江高美古 2.4m (YNAO/CAS)",
+      "lat_deg": 26.695,
+      "lon_deg": 100.03,
+      "max_alt_deg": 27.36,
+      "min_airmass": 2.18,
+      "observable": true,
+      "note": "可观测（2027-04-20 凌晨上中天，完全处于暗夜窗口）"
+    },
+    {
+      "site": "南极昆仑站 AST3 (Dome A)",
+      "lat_deg": -80.417,
+      "lon_deg": 77.117,
+      "max_alt_deg": 45.53,
+      "min_airmass": 1.4,
+      "observable": true,
+      "note": "可观测（2027-04-20 凌晨上中天，完全处于暗夜窗口）"
+    },
+    {
+      "site": "兴隆 LAMOST (NAOC/CAS)",
+      "lat_deg": 40.396,
+      "lon_deg": 117.577,
+      "max_alt_deg": 13.66,
+      "min_airmass": 4.23,
+      "observable": false,
+      "note": "超出赤纬覆盖下限（LAMOST >= -10°, FAST >= -14.4°）"
+    },
+    {
+      "site": "贵州 FAST (NAOC/CAS)",
+      "lat_deg": 25.653,
+      "lon_deg": 106.857,
+      "max_alt_deg": 28.4,
+      "min_airmass": 2.1,
+      "observable": false,
+      "note": "超出赤纬覆盖下限（LAMOST >= -10°, FAST >= -14.4°）"
+    },
+    {
+      "site": "青海冷湖天文观测基地",
+      "lat_deg": 38.607,
+      "lon_deg": 93.896,
+      "max_alt_deg": 15.45,
+      "min_airmass": 3.75,
+      "observable": false,
+      "note": "最大地平高度过低（< 20°）"
+    }
+  ]
+}

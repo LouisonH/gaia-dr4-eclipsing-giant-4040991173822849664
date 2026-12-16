@@ -1,0 +1,56 @@
+{
+  "fM_min_msun": 0.2328,
+  "K1_min_kms": 17.19,
+  "m2_min_from_RVS_msun": 1.038,
+  "flux_drop_pri_frac": 0.3484,
+  "flux_drop_sec_frac": 0.1551,
+  "surface_brightness_ratio_J": 0.445,
+  "implied_T2_over_T1": 0.817,
+  "implied_T2_K_if_T1_4750": 3880.0,
+  "binary_grid": [
+    {
+      "m2_msun": 1.05,
+      "q": 0.911,
+      "a_au": 1.512,
+      "a_rsun": 325.2,
+      "alpha_rel_mas": 0.917,
+      "R_L1_rsun": 125.9,
+      "f_light_2": 0.365,
+      "L2_over_L1": 0.574,
+      "est_eclipse_dur_d": 12.8
+    },
+    {
+      "m2_msun": 1.15,
+      "q": 0.997,
+      "a_au": 1.535,
+      "a_rsun": 330.0,
+      "alpha_rel_mas": 0.931,
+      "R_L1_rsun": 125.1,
+      "f_light_2": 0.389,
+      "L2_over_L1": 0.636,
+      "est_eclipse_dur_d": 12.6
+    },
+    {
+      "m2_msun": 1.3,
+      "q": 1.127,
+      "a_au": 1.568,
+      "a_rsun": 337.1,
+      "alpha_rel_mas": 0.951,
+      "R_L1_rsun": 124.2,
+      "f_light_2": 0.422,
+      "L2_over_L1": 0.73,
+      "est_eclipse_dur_d": 12.3
+    },
+    {
+      "m2_msun": 1.5,
+      "q": 1.301,
+      "a_au": 1.609,
+      "a_rsun": 346.0,
+      "alpha_rel_mas": 0.976,
+      "R_L1_rsun": 123.3,
+      "f_light_2": 0.46,
+      "L2_over_L1": 0.852,
+      "est_eclipse_dur_d": 11.9
+    }
+  ]
+}

@@ -147,12 +147,15 @@ def main() -> None:
     epochs = np.array([0.0, 1.0, 2.0])
     times = np.array([t_pri_1, t_pri_2, t_pri_3])
     P_ecl, T0_pri = np.polyfit(epochs, times, 1)
-    # Propagate ~2d cadence uncertainty over 2 cycles
-    P_ecl_err_est = round(math.sqrt(2.0**2 + 2.0**2) / 2.0, 2)
+    # Honest single-night eclipse timing uncertainty (sigma_t ~ 2-3 d, since E=1 egress extends >3 d)
+    # Propagated OLS prediction uncertainty at E=8: sigma_t * sqrt(1 + (8-1)^2 / 2) = 5.05 * sigma_t (~10-15 d)
+    sigma_t_assumed_d = 3.0
+    next_pri_unc_d = round(sigma_t_assumed_d * math.sqrt(1.0 + 49.0 / 2.0), 1)
 
     p_astro = float(row_dict["period"])
     p_astro_err = float(row_dict["period_error"])
-    p_diff_sigma = abs(P_ecl - p_astro) / math.hypot(p_astro_err, P_ecl_err_est)
+    p_diff_sigma = abs(P_ecl - p_astro) / p_astro_err
+    asassn_n_nights = int(len(np.unique(np.floor(df_as["mjd"].to_numpy() - 0.5).astype(int))))
 
     phi_sec = ((t_sec_1 - T0_pri) / P_ecl) % 1.0
     e_cos_w_phot = (math.pi / 2.0) * (phi_sec - 0.5)
@@ -205,6 +208,7 @@ def main() -> None:
         },
         "eclipses_observed": {
             "asassn_n_clean": len(df_as),
+            "asassn_n_unique_nights": asassn_n_nights,
             "asassn_mjd_span": [round(float(df_as["mjd"].min()), 2), round(float(df_as["mjd"].max()), 2)],
             "asassn_v_med": round(v_med, 3),
             "asassn_out_rms": round(v_std_out, 3),
@@ -215,15 +219,16 @@ def main() -> None:
             "secondary_1_asassn": {"mjd": t_sec_1, "utc": mjd_to_iso(t_sec_1), "v_mag": 13.356, "depth_mag": round(13.356 - v_med, 3)},
         },
         "ephemeris": {
-            "P_ecl_d": round(float(P_ecl), 3),
-            "P_ecl_unc_est_d": P_ecl_err_est,
+            "P_ecl_prelim_d": round(float(P_ecl), 3),
+            "ephemeris_note": "Preliminary linear fit to 3 sparse single-night primaries; true eclipse centers unconstrained within ~2-3 d.",
             "T0_pri_mjd": round(float(T0_pri), 3),
             "P_astro_vs_P_ecl_sigma": round(float(p_diff_sigma), 2),
             "phi_sec": round(float(phi_sec), 4),
             "e_cos_w_phot": round(float(e_cos_w_phot), 4),
             "e_cos_w_astro": round(float(e_cos_w_astro), 4),
             "next_primary_mjd": round(float(next_pri_mjd), 2),
-            "next_primary_utc": next_pri_utc,
+            "next_primary_unc_d": next_pri_unc_d,
+            "next_primary_window_utc": "2027-04 (MJD 61515 +/- 15 d)",
             "next_primary_epoch_num": int(k_pri),
             "next_secondary_mjd": round(float(next_sec_mjd), 2),
             "next_secondary_utc": next_sec_utc,
@@ -320,9 +325,9 @@ def main() -> None:
         f"Gaia DR4 {SID} | 2MASS 17424351-3556445",
         f"d={row_dict['dist_pc']}pc (b=-3.15°) | Teff=4623K, logg=2.10, R1=18.7Rsun",
         f"Gaia 3D Orbit: P={p_astro:.1f}±{p_astro_err:.1f}d, i=88.4°, m1=1.15, m2<=2.02Msun",
-        f"Phot Eclipses: P_ecl={P_ecl:.2f}d ({p_diff_sigma:.2f}σ match), ΔG=0.464, ΔV=0.459",
-        f"Secondary φ={phi_sec:.3f} (e*cosω={e_cos_w_phot:+.3f}) | WISE W1-W2={w1_med-w2_med:+.3f}",
-        f"NEXT PREDICTED PRIMARY (E={k_pri}): MJD {next_pri_mjd:.1f} ({next_pri_utc} ± 6d)",
+        f"Phot Eclipses: prelim P≈{P_ecl:.1f}d (ASAS-SN 305 obs/174 nights), ΔG=0.465, ΔV=0.459",
+        f"Secondary φ≈{phi_sec:.3f} (e*cosω={e_cos_w_phot:+.3f}) | WISE W1-W2={w1_med-w2_med:+.3f}",
+        f"NEXT PRIMARY WINDOW (E={k_pri}): MJD {next_pri_mjd:.0f} ± 15d (2027 April)",
         f"Anti-collision: OpenAlex=0, arXiv=0, GitHub=0, SIMBAD=0, VSX=0",
     ])
     ax4.text(
